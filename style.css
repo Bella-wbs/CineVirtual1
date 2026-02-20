@@ -1,0 +1,51 @@
+h1 {
+    color: crimson;
+    font-size: 50px;
+    font-family: "Lucida Handwriting", "Brush Script MT", cursive;
+    text-align: center;
+    font-weight: bold;
+    text-transform: uppercase;
+
+}
+
+#container1 {
+    background-color: cadetblue;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+p {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 30px;
+    color: whitesmoke;
+    text-align: justify;
+    line-height: 1.5;
+    text-align: center;
+}
+
+body {
+    background-color: #333333;
+}
+
+table {
+    background-color: cadetblue;
+    width: 70%;
+    height: 400px margin-left: auto margin-right: auto border-collapse: separate;
+    border-spacing: 10;
+    border: 1px solid black;
+    border-radius: 15px;
+    -moz-border-radius: 20px;
+    padding: 2px;
+}
+
+#container2 {
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    margin-left: auto margin-right: auto
+}
+
+img {
+    width: 240px;
+    height: 300px;
+}
